@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#030b18"/>
+      <stop offset="50%" stop-color="#071b2c"/>
+      <stop offset="100%" stop-color="#132e4a"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#ffd700" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#071b2c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff6c8"/>
+      <stop offset="50%" stop-color="#ffd700"/>
+      <stop offset="100%" stop-color="#c9a227"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#halo)"/>
+  <rect x="34" y="34" width="1132" height="562" rx="26" fill="none" stroke="#ffd700" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="46" y="46" width="1108" height="538" rx="18" fill="none" stroke="#ffd700" stroke-opacity="0.2" stroke-width="1"/>
+  <g fill="#fff" opacity="0.7">
+    <circle cx="140" cy="120" r="2.5"/><circle cx="260" cy="95" r="2"/><circle cx="960" cy="110" r="3"/>
+    <circle cx="1060" cy="190" r="2"/><circle cx="190" cy="480" r="2.5"/><circle cx="1020" cy="470" r="2.5"/>
+    <circle cx="320" cy="210" r="2" fill="#2dd4bf"/><circle cx="880" cy="220" r="2.5" fill="#f9a8d4"/>
+  </g>
+  <path d="M600 96 L611 124 L641 126 L618 145 L625 174 L600 158 L575 174 L582 145 L559 126 L589 124 Z" fill="url(#gold)"/>
+  <text x="600" y="275" text-anchor="middle" fill="#ffe58a" font-family="Georgia, serif" font-size="34" font-style="italic">Christmas Wonderland</text>
+  <text x="600" y="365" text-anchor="middle" fill="url(#gold)" font-family="Georgia, serif" font-size="82" font-weight="700" letter-spacing="4">MERRY CHRISTMAS</text>
+  <text x="600" y="438" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="26">Cây thông ánh sáng 3D · 65 Lời chúc · Hộp quà bí mật · Thiệp mời 3D</text>
+  <text x="600" y="510" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="20">May your Christmas be filled with love, joy and happiness</text>
+</svg>
